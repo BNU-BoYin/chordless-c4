@@ -1,6 +1,6 @@
 # Edge participation in chordless 4-cycles
 
-This repository contains the three core algorithms from *Chordless 4-cycle edges follow power laws and form distinct backbones*. A chordless 4-cycle is a square with neither diagonal present. An edge's participation count is the number of such squares that contain it.
+This repository contains the three core algorithms from *Power-law organization of chordless four-cycles in complex networks*. A chordless 4-cycle is a square with neither diagonal present. An edge's participation count is the number of such squares that contain it.
 
 All three algorithms are in [algorithms.py](algorithms.py). The examples use synthetic graphs and run independently without external data.
 
